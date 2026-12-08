@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DALATLINK | Bất Động Sản Nghỉ Dưỡng Sang Trọng Ven Đà Lạt</title>
+    <meta name="description" content="DALATLINK - Kiến tạo không gian nghỉ dưỡng tinh tuyển giữa rừng thông ven Đà Lạt. Biệt thự đồi thông, đất nền nghỉ dưỡng pháp lý minh bạch tại Lâm Hà, Nam Ban, Tà Nung.">
+    
+    <!-- Google Fonts: Playfair Display & Be Vietnam Pro -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#F9F6F0',
+                        sand: '#EFE9DD',
+                        pine: '#1E2621',
+                        pineLight: '#2C3730',
+                        moss: '#5A685D',
+                        amberGold: '#C48B5A',
+                        amberDark: '#A87143',
+                        charcoal: '#242422'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 50px -15px rgba(30, 38, 33, 0.12)',
+                        'card': '0 10px 30px -10px rgba(30, 38, 33, 0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F9F6F0;
+            color: #242422;
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .font-serif-display {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+        .glass-nav {
+            background: rgba(249, 246, 240, 0.88);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(196, 139, 90, 0.18);
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(22, 29, 25, 0.55) 0%, rgba(22, 29, 25, 0.35) 50%, rgba(22, 29, 25, 0.82) 100%);
+        }
+        .card-zoom img {
+            transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .card-zoom:hover img {
+            transform: scale(1.06);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F9F6F0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C48B5A;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amberGold selection:text-white">
+
+    <!-- ================= NAVBAR ================= -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-pine flex items-center justify-center border border-amberGold/50 group-hover:border-amberGold transition">
+                    <svg class="w-5 h-5 text-amberGold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3L4 14h5l-3 5h12l-3-5h5L12 3z" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-serif-display text-2xl font-bold tracking-wider text-pine block leading-none">DALATLINK</span>
+                    <span class="text-[10px] uppercase tracking-[0.25em] text-amberDark font-medium block mt-1">Luxury Resort Realty</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-pine/90">
+                <a href="#triet-ly" class="hover:text-amberDark transition">Giá Trị Độc Bản</a>
+                <a href="#bo-suu-tap" class="hover:text-amberDark transition">Bộ Sưu Tập</a>
+                <a href="#vi-tri" class="hover:text-amberDark transition">Tọa Độ Ven Đô</a>
+                <a href="#tu-van" class="hover:text-amberDark transition">Tư Vấn Riêng</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="hidden md:flex items-center gap-4">
+                <a href="tel:0909000000" class="text-sm font-medium text-pine hover:text-amberDark transition">
+                    0909.xxx.xxx
+                </a>
+                <a href="#tu-van" class="px-5 py-2.5 rounded-full bg-pine text-cream text-sm font-medium hover:bg-amberDark transition duration-300 shadow-sm">
+                    Đặt Lịch Tham Quan
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-pine focus:outline-none" aria-label="Mở menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-amberGold/20 px-6 py-5 space-y-4">
+            <a href="#triet-ly" class="block text-base font-medium text-pine">Giá Trị Độc Bản</a>
+            <a href="#bo-suu-tap" class="block text-base font-medium text-pine">Bộ Sưu Tập</a>
+            <a href="#vi-tri" class="block text-base font-medium text-pine">Tọa Độ Ven Đô</a>
+            <a href="#tu-van" class="block w-full text-center py-3 rounded-full bg-pine text-cream font-medium">Đặt Lịch Tham Quan</a>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="relative min-h-[92vh] flex items-center pt-20 overflow-hidden">
+        <!-- Background Image -->
+        <img 
+            src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=2000&q=85" 
+            alt="Biệt thự gỗ sang trọng giữa rừng thông Đà Lạt trong sương sớm" 
+            class="absolute inset-0 w-full h-full object-cover object-center scale-105"
+            onerror="this.style.backgroundColor='#1E2621'; this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221600%22 height=%22900%22%3E%3Crect fill=%22%231E2621%22 width=%22100%25%22 height=%22100%25%22/%3E%3C/svg%3E';"
+        >
+        <div class="absolute inset-0 hero-gradient"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 w-full py-16">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-amberGold/40 text-amberGold text-xs uppercase tracking-[0.2em] mb-6">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amberGold"></span>
+                    Tuyệt Tác Nghỉ Dưỡng Ven Đà Lạt
+                </div>
+
+                <h1 class="font-serif-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-cream leading-[1.18] mb-6">
+                    Chạm Giữa Rừng Thông,<br>
+                    <span class="italic text-amberGold font-normal">An Trú Giữa Tầng Mây</span>
+                </h1>
+
+                <p class="text-cream/85 text-base sm:text-lg font-light leading-relaxed max-w-2xl mb-10">
+                    DALATLINK tuyển chọn những quỹ đất đồi thông nguyên bản và biệt thự nghỉ dưỡng kiến trúc gỗ ấm áp tại Nam Ban, Lâm Hà, Tà Nung — nơi khí hậu se lạnh quanh năm giao hòa cùng giá trị đầu tư truyền đời.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="#bo-suu-tap" class="px-8 py-4 rounded-full bg-amberGold text-pine font-semibold text-sm tracking-wide hover:bg-cream transition duration-300 shadow-lg">
+                        Khám Phá Bộ Sưu Tập
+                    </a>
+                    <a href="#tu-van" class="px-8 py-4 rounded-full bg-white/10 backdrop-blur-md border border-cream/30 text-cream font-medium text-sm hover:bg-white/20 transition duration-300">
+                        Nhận Danh Mục Quỹ Đất Độc Quyền
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Filter Bar -->
+            <div class="mt-14 bg-cream/95 backdrop-blur-md rounded-2xl p-4 sm:p-6 shadow-luxury border border-amberGold/20 max-w-5xl">
+                <div class="grid grid-cols-1 sm:grid-cols-4 gap-4 items-end">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-moss font-semibold mb-2">Khu Vực Tinh Tuyển</label>
+                        <select id="filter-location" class="w-full bg-sand/60 border border-amberGold/25 rounded-xl px-4 py-3 text-sm text-pine focus:outline-none focus:border-amberGold">
+                            <option value="all">Tất cả vùng ven Đà Lạt</option>
+                            <option value="Nam Ban">Thị trấn Nam Ban - Lâm Hà</option>
+                            <option value="Nam Hà">Xã Nam Hà - Lâm Hà</option>
+                            <option value="Tà Nung">Cung đường Tà Nung</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-moss font-semibold mb-2">Loại Hình BĐS</label>
+                        <select id="filter-type" class="w-full bg-sand/60 border border-amberGold/25 rounded-xl px-4 py-3 text-sm text-pine focus:outline-none focus:border-amberGold">
+                            <option value="all">Tất cả loại hình</option>
+                            <option value="villa">Biệt Thự Nghỉ Dưỡng</option>
+                            <option value="land">Đất Nền View Rừng Thông</option>
+                            <option value="farmstay">Farmstay & Homestay</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-moss font-semibold mb-2">Pháp Lý</label>
+                        <div class="w-full bg-sand/60 border border-amberGold/25 rounded-xl px-4 py-3 text-sm text-pine font-medium">
+                            100% Sổ Hồng Riêng
+                        </div>
+                    </div>
+                    <div>
+                        <button onclick="applyHeroFilter()" class="w-full py-3.5 px-6 rounded-xl bg-pine text-cream font-medium text-sm hover:bg-amberDark transition duration-300 flex items-center justify-center gap-2">
+                            <span>Tìm Bất Động Sản</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BRAND PHILOSOPHY ================= -->
+    <section id="triet-ly" class="py-24 px-6 lg:px-10 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <!-- Left Image Collage -->
+            <div class="lg:col-span-6 relative">
+                <div class="rounded-2xl overflow-hidden shadow-luxury aspect-[4/5] bg-sand">
+                    <img 
+                        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" 
+                        alt="Nội thất gỗ ấm áp nhìn ra rừng thông Đà Lạt" 
+                        class="w-full h-full object-cover"
+                        onerror="this.style.backgroundColor='#EFE9DD';"
+                    >
+                </div>
+                <!-- Floating Warm Card -->
+                <div class="hidden sm:block absolute -bottom-8 -right-6 bg-pine text-cream p-7 rounded-2xl shadow-luxury max-w-xs border border-amberGold/30">
+                    <p class="font-serif-display text-3xl text-amberGold font-semibold">1.050m</p>
+                    <p class="text-xs uppercase tracking-widest text-cream/70 mt-1 mb-3">Độ cao lý tưởng</p>
+                    <p class="text-sm text-cream/90 font-light leading-relaxed">
+                        Nhiệt độ trung bình 17°C – 23°C quanh năm, giữ trọn vẻ nguyên sơ của rừng thông và thung lũng mây.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Editorial Content -->
+            <div class="lg:col-span-6 space-y-6">
+                <span class="text-xs uppercase tracking-[0.25em] text-amberDark font-semibold">Triết Lý Tuyển Chọn DALATLINK</span>
+                <h2 class="font-serif-display text-3xl sm:text-4xl lg:text-[42px] text-pine leading-tight font-semibold">
+                    Không Chỉ Là Bất Động Sản, Đó Là Một Nếp Sống Chậm Đầy Tinh Tế
+                </h2>
+                <p class="text-moss text-base leading-relaxed">
+                    Thay vì những khu đô thị bê tông ngột ngạt, <strong>DALATLINK</strong> tập trung vào các tọa độ vàng vùng ven Đà Lạt — nơi chỉ cách trung tâm phố hoa 20–30 phút di chuyển nhưng mở ra không gian biệt lập, ấm cúng và chan hòa thiên nhiên.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+                    <div class="p-5 rounded-xl bg-sand/70 border border-amberGold/20">
+                        <div class="w-9 h-9 rounded-lg bg-amberGold/20 text-amberDark flex items-center justify-center mb-3 font-serif-display font-bold">01</div>
+                        <h3 class="font-semibold text-pine text-base mb-1">Pháp Lý Minh Bạch</h3>
+                        <p class="text-sm text-moss leading-relaxed">Thẩm định quy hoạch 3 lớp, sổ hồng riêng từng nền, sẵn sàng thổ cư xây dựng ngay.</p>
+                    </div>
+                    <div class="p-5 rounded-xl bg-sand/70 border border-amberGold/20">
+                        <div class="w-9 h-9 rounded-lg bg-amberGold/20 text-amberDark flex items-center justify-center mb-3 font-serif-display font-bold">02</div>
+                        <h3 class="font-semibold text-pine text-base mb-1">Kiến Trúc Ấm Cúng</h3>
+                        <p class="text-sm text-moss leading-relaxed">Ưu tiên vật liệu gỗ tự nhiên, đá chẻ địa phương và hệ kính lớn đón trọn ánh nắng ban mai.</p>
+                    </div>
+                    <div class="p-5 rounded-xl bg-sand/70 border border-amberGold/20">
+                        <div class="w-9 h-9 rounded-lg bg-amberGold/20 text-amberDark flex items-center justify-center mb-3 font-serif-display font-bold">03</div>
+                        <h3 class="font-semibold text-pine text-base mb-1">Tầm Nhìn Săn Mây</h3>
+                        <p class="text-sm text-moss leading-relaxed">Địa thế triền đồi thoai thoải, view trực diện rừng thông nguyên sinh hoặc thung lũng săn mây.</p>
+                    </div>
+                    <div class="p-5 rounded-xl bg-sand/70 border border-amberGold/20">
+                        <div class="w-9 h-9 rounded-lg bg-amberGold/20 text-amberDark flex items-center justify-center mb-3 font-serif-display font-bold">04</div>
+                        <h3 class="font-semibold text-pine text-base mb-1">Khai Thác Dòng Tiền</h3>
+                        <p class="text-sm text-moss leading-relaxed">Hỗ trợ thiết kế, thi công và vận hành lưu trú nghỉ dưỡng sinh lời bền vững.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURED PROPERTIES ================= -->
+    <section id="bo-suu-tap" class="py-24 bg-sand/60 border-y border-amberGold/15">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <!-- Section Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.25em] text-amberDark font-semibold">Danh Mục Độc Quyền 2026</span>
+                    <h2 class="font-serif-display text-3xl sm:text-4xl text-pine font-semibold mt-2">
+                        Bộ Sưu Tập Nghỉ Dưỡng Tinh Tuyển
+                    </h2>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="flex flex-wrap gap-2" id="category-tabs">
+                    <button data-category="all" class="tab-btn active px-5 py-2.5 rounded-full text-sm font-medium bg-pine text-cream transition">
+                        Tất Cả
+                    </button>
+                    <button data-category="villa"
